@@ -34,11 +34,11 @@
 
 ## 5. 翻译文章
 
-在你的电脑上找到刚刚保存的文件，使用编辑器打开，开始进行翻译，翻译时保留中文和英文，由于Mardkown的语法格式，需要空一行再录入翻译内容。
+在你的电脑上找到刚刚保存的文件，使用编辑器打开，开始进行翻译，翻译时保留英文，在新起一行记录翻译内容。
 
 ## 6. 提交翻译
 
-翻译完成之后，在你 Fork 的仓库中找到对应的你翻译的文章，然后点击编辑按钮，将你的译文复制进去并将原有内容覆盖掉。滚动到页面最下方，第一步填写 Commit changes 信息并提交，初次提交译文时请勾选 ` Commit directly to the master branch.`，之后点击 `Commit changes`
+翻译完成之后，在你 Fork 的仓库中找到对应的你翻译的文章，然后点击编辑按钮，将你的译文复制进去并将原有内容覆盖掉。滚动到页面最下方，第一步填写 Commit changes 信息并提交，初次提交译文时请勾选 ` Commit directly to the training/first-device.`，之后点击 `Commit changes`
  按钮进行提交。
 
 ![image](https://user-images.githubusercontent.com/7054676/32691506-64f413d6-c743-11e7-94e5-0a0ff903f523.png)
