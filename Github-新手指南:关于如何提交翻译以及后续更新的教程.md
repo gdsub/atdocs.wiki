@@ -25,11 +25,11 @@
 ![image](https://user-images.githubusercontent.com/7054676/32691439-8848a442-c742-11e7-8ac1-409de8201a38.png)
 
 关联上级目录
-git remote add upstream https://github.com/gdsub/atdocs.git
+~~~git remote add upstream https://github.com/gdsub/atdocs.git~~~
 
 如果项目有新的更新，更新本地仓库
 
-git fetch upstream
+~~~git fetch upstream~~~
 
 ## 5. 找到翻译的文章
 
